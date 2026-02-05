@@ -1,0 +1,110 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  /* Softened the background slightly */
+  background-color: #ffe6e6;
+  background-image: url("bgdesert.jpg"); 
+  font-family: 'Arial', sans-serif;
+  flex-direction: column;
+}
+
+.container {
+  text-align: center;
+  /* --- NEW FRAME STYLES --- */
+  background-color: white;
+  
+  /* The Red Frame */
+  border: 4px solid #d32f2f; 
+  
+  /* Makes the frame round and cute */
+  border-radius: 25px; 
+  
+  /* Spacing inside the frame */
+  padding: 40px; 
+  
+  /* Prevents it from touching edge of phone screens */
+  width: 90%; 
+  max-width: 500px;
+  
+  /* A soft shadow to make it pop like a card */
+  box-shadow: 0 10px 25px rgba(211, 47, 47, 0.2); 
+  
+  /* Optional: Inner dashed line for extra cuteness */
+  outline: 2px dashed #ff8a80;
+  outline-offset: -15px;
+}
+
+h1 {
+  font-size: 2.5em;
+  color: #d32f2f;
+  margin-bottom: 20px;
+  /* Cute text shadow */
+  text-shadow: 2px 2px 0px #ffcdd2;
+}
+
+.buttons {
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+  gap: 20px; /* Space between buttons */
+}
+
+.yes-button {
+  font-size: 1.5em;
+  padding: 12px 30px;
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  /* Fully rounded corners (pill shape) */
+  border-radius: 50px; 
+  cursor: pointer;
+  font-weight: bold;
+  box-shadow: 0 5px 0 #388e3c; /* 3D button effect */
+  transition: all 0.2s ease;
+}
+
+.yes-button:hover {
+  transform: scale(1.1); /* Grows slightly */
+  background-color: #45a049;
+}
+
+.yes-button:active {
+  transform: scale(0.95);
+  box-shadow: 0 2px 0 #388e3c;
+}
+
+.no-button {
+  font-size: 1.5em;
+  padding: 12px 30px;
+  background-color: #f44336;
+  color: white;
+  border: none;
+  /* Fully rounded corners */
+  border-radius: 50px; 
+  cursor: pointer;
+  font-weight: bold;
+  box-shadow: 0 5px 0 #d32f2f; /* 3D button effect */
+  transition: all 0.2s ease;
+}
+
+.no-button:hover {
+  background-color: #e53935;
+  transform: rotate(5deg); /* Tilts slightly */
+}
+
+.no-button:active {
+  transform: scale(0.95);
+  box-shadow: 0 2px 0 #d32f2f;
+}
+
+.gif_container img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 15px;
+  margin-top: 20px;
+  /* Cute border around the image */
+  border: 3px solid #ffebee; 
+}

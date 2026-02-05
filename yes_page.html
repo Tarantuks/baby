@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taip ir žinojau! <3</title>
+    <link rel="stylesheet" href="./yes_style.css">
+    <!-- Konfeti biblioteka -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <style>
+        /* Papildomas stilius, kad tekstas judėtų */
+        @keyframes heartbeat {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+        .header_text {
+            animation: heartbeat 2s infinite ease-in-out;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1 class="header_text">Taip ir žinojau, kad sutiksi ;) Susitiksim Vasario 14-tą <333</h1>
+        <div class="gif_container">
+            <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExN3VyOWU2anI0dXpubTF2emhrOGRkM2UyMXU5MmZmZWlwMjV5cWxwMSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/1oovXlnVmg6pXdjHq3/giphy.gif">
+        </div>
+    </div>
+
+    <script>
+        // Paleidžia konfeti (šaudykles) kai užsikrauna puslapis
+        window.onload = function() {
+            var duration = 3000; // Kiek laiko kris konfeti (3 sekundės)
+            var end = Date.now() + duration;
+
+            (function frame() {
+                confetti({
+                    particleCount: 5,
+                    angle: 60,
+                    spread: 55,
+                    origin: { x: 0 },
+                    colors: ['#ff0000', '#ff69b4', '#ffffff'] // Raudona, rožinė, balta
+                });
+                confetti({
+                    particleCount: 5,
+                    angle: 120,
+                    spread: 55,
+                    origin: { x: 1 },
+                    colors: ['#ff0000', '#ff69b4', '#ffffff']
+                });
+
+                if (Date.now() < end) {
+                    requestAnimationFrame(frame);
+                }
+            }());
+        };
+    </script>
+</body>
+</html>
